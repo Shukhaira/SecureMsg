@@ -1,0 +1,50 @@
+[2026-06-16 09:50:19] [AUTH] New user registered: Ajnas
+[2026-06-16 09:50:38] [AUTH] Successful login: Ajnas
+[2026-06-16 09:50:41] [AUTH] User logged out: Ajnas
+[2026-06-16 09:51:05] [AUTH] New user registered: Shukhaira
+[2026-06-16 09:51:54] [AUTH] New user registered: Ramya
+[2026-06-16 09:52:03] [AUTH] Successful login: Ramya
+[2026-06-16 09:52:07] [AUTH] User logged out: Ramya
+[2026-06-16 09:52:46] [AUTH] New user registered: Shan
+[2026-06-16 09:52:51] [AUTH] Successful login: Ramya
+[2026-06-16 09:52:52] [KEY] New AES-256 key generated for pair: Ajnas::Ramya
+[2026-06-16 09:52:59] [ENCRYPT] Message encrypted (len=2)
+[2026-06-16 09:52:59] [DECRYPT] Message decrypted successfully.
+[2026-06-16 09:53:01] [KEY] New AES-256 key generated for pair: Ramya::Shan
+[2026-06-16 09:53:05] [ENCRYPT] Message encrypted (len=2)
+[2026-06-16 09:53:05] [DECRYPT] Message decrypted successfully.
+[2026-06-16 09:53:08] [KEY] New AES-256 key generated for pair: Ramya::Shukhaira
+[2026-06-16 09:53:12] [ENCRYPT] Message encrypted (len=3)
+[2026-06-16 09:53:12] [DECRYPT] Message decrypted successfully.
+[2026-06-16 09:53:18] [AUTH] User logged out: Ramya
+[2026-06-16 09:53:41] [AUTH] Successful login: Shan
+[2026-06-16 09:53:43] [KEY] New AES-256 key generated for pair: Ajnas::Shan
+[2026-06-16 09:53:44] [KEY] New AES-256 key generated for pair: Shan::Shukhaira
+[2026-06-16 09:53:45] [DECRYPT] Message decrypted successfully.
+[2026-06-16 09:53:56] [ENCRYPT] Message encrypted (len=22)
+[2026-06-16 09:53:56] [DECRYPT] Message decrypted successfully.
+[2026-06-16 09:53:56] [DECRYPT] Message decrypted successfully.
+[2026-06-16 09:54:14] [ATTACK] Replay attack simulation: re-sending message ID=4
+[2026-06-16 09:54:14] [ATTACK] Replay result: ✅ Attack DETECTED — duplicate message ID rejected.
+[2026-06-16 09:54:16] [ATTACK] MitM simulation: attacker intercepted and modified ciphertext.
+[2026-06-16 09:54:16] [ATTACK] MitM: ciphertext tampered. HMAC should now fail on decrypt.
+[2026-06-16 09:54:16] [DECRYPT_FAIL] HMAC mismatch — message integrity violated!
+[2026-06-16 09:59:01] [AUTH] Successful login: Ajnas
+[2026-06-16 14:57:05] [AUTH] Successful login: Ajnas
+[2026-06-16 14:57:12] [DECRYPT] Message decrypted successfully.
+[2026-06-16 14:57:14] [DECRYPT] Message decrypted successfully.
+[2026-06-16 14:57:14] [KEY] New AES-256 key generated for pair: Ajnas::Shukhaira
+[2026-06-16 14:57:21] [AUTH] User logged out: Ajnas
+[2026-06-16 14:57:27] [AUTH] Successful login: Ajnas
+[2026-06-16 14:57:30] [AUTH] User logged out: Ajnas
+[2026-06-16 14:57:55] [AUTH] Failed login — wrong password for: Shukhaira
+[2026-06-16 14:58:03] [AUTH] Successful login: Shukhaira
+[2026-06-16 14:58:12] [DECRYPT] Message decrypted successfully.
+[2026-06-16 14:58:16] [DECRYPT] Message decrypted successfully.
+[2026-06-16 15:00:59] [ATTACK] MitM simulation: attacker intercepted and modified ciphertext.
+[2026-06-16 15:00:59] [ATTACK] MitM: ciphertext tampered. HMAC should now fail on decrypt.
+[2026-06-16 15:00:59] [DECRYPT_FAIL] HMAC mismatch — message integrity violated!
+[2026-06-16 15:01:07] [ATTACK] Replay attack simulation: re-sending message ID=3
+[2026-06-16 15:01:07] [ATTACK] Replay result: ✅ Attack DETECTED — duplicate message ID rejected.
+[2026-06-16 15:18:51] [ATTACK] Brute-force simulation started against user: Shukhaira
+[2026-06-16 15:18:51] [ATTACK] Brute-force result for Shukhaira: ✅ Password not in common list (20 attempts). Brute-force failed.
